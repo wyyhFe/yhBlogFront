@@ -1,0 +1,4 @@
+• turbo 2.8.11
+@shiro/web:dev: ERROR: command finished with error: command (D:\1\blog\shiro\apps\web) C:\nvm4w\nodejs\pnpm.CMD run dev exited (-1)
+@shiro/web#dev: command (D:\1\blog\shiro\apps\web) C:\nvm4w\nodejs\pnpm.CMD run dev exited (-1)
+ ERROR  run failed: command  exited (-1)

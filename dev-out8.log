@@ -1,0 +1,375 @@
+
+> shiro@ dev D:\1\blog\shiro
+> turbo dev --filter @shiro/web
+
+• Packages in scope: @shiro/web
+• Running dev in 1 packages
+• Remote caching disabled
+@shiro/web:dev: cache bypass, force executing 2f955ffbf6cb6b3e
+@shiro/web:dev: 
+@shiro/web:dev: > @shiro/web@6.6.7 dev D:\1\blog\shiro\apps\web
+@shiro/web:dev: > cross-env NODE_ENV=development next dev -p 2323 --turbo
+@shiro/web:dev: 
+@shiro/web:dev: [dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+@shiro/web:dev: ⚠ Invalid next.config.mjs options detected: 
+@shiro/web:dev: ⚠     Unrecognized key(s) in object: 'turbopackImportTypeText' at "experimental"
+@shiro/web:dev: ⚠ See more info here: https://nextjs.org/docs/messages/invalid-next-config
+@shiro/web:dev: ▲ Next.js 16.1.6 (Turbopack)
+@shiro/web:dev: - Local:         http://localhost:2323
+@shiro/web:dev: - Network:       http://192.168.3.69:2323
+@shiro/web:dev: - Experiments (use with caution):
+@shiro/web:dev:   ✓ globalNotFound
+@shiro/web:dev:   ? turbopackImportTypeText (invalid experimental key)
+@shiro/web:dev:   ✓ webpackBuildWorker
+@shiro/web:dev: 
+@shiro/web:dev: ✓ Starting...
+@shiro/web:dev: ✓ Ready in 12.5s
+@shiro/web:dev: ○ Compiling /[locale]/posts/[category]/[slug] ...
+@shiro/web:dev: ✓ Finished writing to filesystem cache in 11.5s
+@shiro/web:dev: ⨯ Error [FetchError]: [GET] "/aggregate?theme=shiro": <no response> Failed to parse URL from /aggregate?theme=shiro
+@shiro/web:dev:     at async fetcher (src\app\[locale]\api.tsx:19:19)
+@shiro/web:dev:   17 |   const queryClient = getQueryClient()
+@shiro/web:dev:   18 |   const fetcher = async () => {
+@shiro/web:dev: > 19 |     const data = (await $fetch<
+@shiro/web:dev:      |                   ^
+@shiro/web:dev:   20 |       AggregateRoot & {
+@shiro/web:dev:   21 |         theme: AppThemeConfig
+@shiro/web:dev:   22 |       } {
+@shiro/web:dev:   digest: '1424828759',
+@shiro/web:dev:   [cause]: TypeError: Failed to parse URL from /aggregate?theme=shiro
+@shiro/web:dev:       at ignore-listed frames {
+@shiro/web:dev:     [cause]: TypeError: Invalid URL
+@shiro/web:dev:         at ignore-listed frames {
+@shiro/web:dev:       code: 'ERR_INVALID_URL',
+@shiro/web:dev:       input: '/aggregate?theme=shiro'
+@shiro/web:dev:     }
+@shiro/web:dev:   }
+@shiro/web:dev: }
+@shiro/web:dev: ⨯ Error [FetchError]: [GET] "/aggregate?theme=shiro": <no response> Failed to parse URL from /aggregate?theme=shiro
+@shiro/web:dev:     at async fetcher (src\app\[locale]\api.tsx:19:19)
+@shiro/web:dev:   17 |   const queryClient = getQueryClient()
+@shiro/web:dev:   18 |   const fetcher = async () => {
+@shiro/web:dev: > 19 |     const data = (await $fetch<
+@shiro/web:dev:      |                   ^
+@shiro/web:dev:   20 |       AggregateRoot & {
+@shiro/web:dev:   21 |         theme: AppThemeConfig
+@shiro/web:dev:   22 |       } {
+@shiro/web:dev:   digest: '1424828759',
+@shiro/web:dev:   [cause]: TypeError: Failed to parse URL from /aggregate?theme=shiro
+@shiro/web:dev:       at ignore-listed frames {
+@shiro/web:dev:     [cause]: TypeError: Invalid URL
+@shiro/web:dev:         at ignore-listed frames {
+@shiro/web:dev:       code: 'ERR_INVALID_URL',
+@shiro/web:dev:       input: '/aggregate?theme=shiro'
+@shiro/web:dev:     }
+@shiro/web:dev:   }
+@shiro/web:dev: }
+@shiro/web:dev: [Request/Server]: /posts/default/123?lang=zh&prefer=lexical
+@shiro/web:dev: locale extracted: zh from referer: http://localhost:2323/posts/default/123
+@shiro/web:dev: [Request/Server]: /posts/default/123?lang=zh&prefer=lexical
+@shiro/web:dev: locale extracted: zh from referer: http://localhost:2323/posts/default/123
+@shiro/web:dev:  GET /posts/default/123 200 in 47s (compile: 43s, proxy.ts: 72ms, render: 3.3s)
+@shiro/web:dev: ✓ Finished filesystem cache database compaction in 10.1s
+@shiro/web:dev: ⨯ Error [FetchError]: [GET] "/aggregate?theme=shiro": <no response> Failed to parse URL from /aggregate?theme=shiro
+@shiro/web:dev:     at async fetcher (src\app\[locale]\api.tsx:19:19)
+@shiro/web:dev:   17 |   const queryClient = getQueryClient()
+@shiro/web:dev:   18 |   const fetcher = async () => {
+@shiro/web:dev: > 19 |     const data = (await $fetch<
+@shiro/web:dev:      |                   ^
+@shiro/web:dev:   20 |       AggregateRoot & {
+@shiro/web:dev:   21 |         theme: AppThemeConfig
+@shiro/web:dev:   22 |       } {
+@shiro/web:dev:   digest: '1424828759',
+@shiro/web:dev:   [cause]: TypeError: Failed to parse URL from /aggregate?theme=shiro
+@shiro/web:dev:       at ignore-listed frames {
+@shiro/web:dev:     [cause]: TypeError: Invalid URL
+@shiro/web:dev:         at ignore-listed frames {
+@shiro/web:dev:       code: 'ERR_INVALID_URL',
+@shiro/web:dev:       input: '/aggregate?theme=shiro'
+@shiro/web:dev:     }
+@shiro/web:dev:   }
+@shiro/web:dev: }
+@shiro/web:dev: [Request/Server]: /posts/default/123?lang=zh&prefer=lexical
+@shiro/web:dev: locale extracted: zh from referer: http://localhost:2323/posts/default/123
+@shiro/web:dev: [Request/Server]: /posts/default/123?lang=zh&prefer=lexical
+@shiro/web:dev: locale extracted: zh from referer: http://localhost:2323/posts/default/123
+@shiro/web:dev:  GET /posts/default/123 200 in 423ms (compile: 188ms, proxy.ts: 23ms, render: 211ms)
+@shiro/web:dev:   Reload env: .env
+@shiro/web:dev: [Request/Server]: http://localhost:2333/posts/default/123?lang=zh&prefer=lexical
+@shiro/web:dev: locale extracted: zh from referer: http://localhost:2323/posts/default/123
+@shiro/web:dev: [Response/Server]: http://localhost:2333/posts/default/123?lang=zh&prefer=lexical 200
+@shiro/web:dev: Error: INVALID_MESSAGE: Message at `common.loading_default` resolved to an array, but only strings are supported. See https://next-intl.dev/docs/usage/translations#arrays-of-messages
+@shiro/web:dev:     at Loading (src\components\ui\loading\index.tsx:18:30)
+@shiro/web:dev:   16 | }) => {
+@shiro/web:dev:   17 |   const t = useTranslations('common')
+@shiro/web:dev: > 18 |   const defaultLoadingText = t('loading_default')
+@shiro/web:dev:      |                              ^
+@shiro/web:dev:   19 |   const nextLoadingText = useDefaultLoadingText
+@shiro/web:dev:   20 |     ? defaultLoadingText
+@shiro/web:dev:   21 |     : loadingText {
+@shiro/web:dev:   code: 'INVALID_MESSAGE',
+@shiro/web:dev:   originalMessage: 'Message at `common.loading_default` resolved to an array, but only strings are supported. See https://next-intl.dev/docs/usage/translations#arrays-of-messages'
+@shiro/web:dev: }
+@shiro/web:dev: Error: INVALID_MESSAGE: Message at `common.loading_default` resolved to an array, but only strings are supported. See https://next-intl.dev/docs/usage/translations#arrays-of-messages
+@shiro/web:dev:     at Loading (src\components\ui\loading\index.tsx:18:30)
+@shiro/web:dev:   16 | }) => {
+@shiro/web:dev:   17 |   const t = useTranslations('common')
+@shiro/web:dev: > 18 |   const defaultLoadingText = t('loading_default')
+@shiro/web:dev:      |                              ^
+@shiro/web:dev:   19 |   const nextLoadingText = useDefaultLoadingText
+@shiro/web:dev:   20 |     ? defaultLoadingText
+@shiro/web:dev:   21 |     : loadingText {
+@shiro/web:dev:   code: 'INVALID_MESSAGE',
+@shiro/web:dev:   originalMessage: 'Message at `common.loading_default` resolved to an array, but only strings are supported. See https://next-intl.dev/docs/usage/translations#arrays-of-messages'
+@shiro/web:dev: }
+@shiro/web:dev:  GET /posts/default/123 200 in 12.5s (compile: 4.8s, proxy.ts: 573ms, render: 7.2s)
+@shiro/web:dev:  GET /posts/default/123 200 in 10.4s (compile: 3.3s, proxy.ts: 19ms, render: 7.1s)
+@shiro/web:dev: ○ Compiling /[locale]/notes ...
+@shiro/web:dev: [Request/Server]: http://localhost:2333/posts/default/123?lang=zh&prefer=lexical
+@shiro/web:dev: locale extracted: zh from referer: http://localhost:2323/posts/default/123
+@shiro/web:dev: [Response/Server]: http://localhost:2333/posts/default/123?lang=zh&prefer=lexical 200
+@shiro/web:dev: Error: INVALID_MESSAGE: Message at `common.loading_default` resolved to an array, but only strings are supported. See https://next-intl.dev/docs/usage/translations#arrays-of-messages
+@shiro/web:dev:     at Loading (src\components\ui\loading\index.tsx:18:30)
+@shiro/web:dev:   16 | }) => {
+@shiro/web:dev:   17 |   const t = useTranslations('common')
+@shiro/web:dev: > 18 |   const defaultLoadingText = t('loading_default')
+@shiro/web:dev:      |                              ^
+@shiro/web:dev:   19 |   const nextLoadingText = useDefaultLoadingText
+@shiro/web:dev:   20 |     ? defaultLoadingText
+@shiro/web:dev:   21 |     : loadingText {
+@shiro/web:dev:   code: 'INVALID_MESSAGE',
+@shiro/web:dev:   originalMessage: 'Message at `common.loading_default` resolved to an array, but only strings are supported. See https://next-intl.dev/docs/usage/translations#arrays-of-messages'
+@shiro/web:dev: }
+@shiro/web:dev: Error: INVALID_MESSAGE: Message at `common.loading_default` resolved to an array, but only strings are supported. See https://next-intl.dev/docs/usage/translations#arrays-of-messages
+@shiro/web:dev:     at Loading (src\components\ui\loading\index.tsx:18:30)
+@shiro/web:dev:   16 | }) => {
+@shiro/web:dev:   17 |   const t = useTranslations('common')
+@shiro/web:dev: > 18 |   const defaultLoadingText = t('loading_default')
+@shiro/web:dev:      |                              ^
+@shiro/web:dev:   19 |   const nextLoadingText = useDefaultLoadingText
+@shiro/web:dev:   20 |     ? defaultLoadingText
+@shiro/web:dev:   21 |     : loadingText {
+@shiro/web:dev:   code: 'INVALID_MESSAGE',
+@shiro/web:dev:   originalMessage: 'Message at `common.loading_default` resolved to an array, but only strings are supported. See https://next-intl.dev/docs/usage/translations#arrays-of-messages'
+@shiro/web:dev: }
+@shiro/web:dev:  GET /posts/default/123 200 in 804ms (compile: 134ms, proxy.ts: 7ms, render: 662ms)
+@shiro/web:dev: [Request/Server]: http://localhost:2333/aggregate/top?size=5
+@shiro/web:dev: locale extracted: zh from referer: http://localhost:2323/posts/default/123
+@shiro/web:dev: [Response/Server]: http://localhost:2333/aggregate/top?size=5 200
+@shiro/web:dev:  GET / 200 in 4.3s (compile: 3.7s, proxy.ts: 6ms, generate-params: 976ms, render: 683ms)
+@shiro/web:dev:  GET / 200 in 4.6s (compile: 4.1s, proxy.ts: 9ms, generate-params: 1028ms, render: 552ms)
+@shiro/web:dev:  GET / 200 in 4.1s (compile: 3.3s, proxy.ts: 6ms, generate-params: 1070ms, render: 766ms)
+@shiro/web:dev:  GET / 200 in 4.2s (compile: 3.8s, proxy.ts: 7ms, generate-params: 1095ms, render: 385ms)
+@shiro/web:dev:  GET / 200 in 5.5s (compile: 5.0s, proxy.ts: 8ms, generate-params: 1088ms, render: 457ms)
+@shiro/web:dev: [Request/Server]: http://localhost:2333/aggregate/timeline
+@shiro/web:dev: locale extracted: zh from referer: http://localhost:2323/posts/default/123
+@shiro/web:dev: [Response/Server]: http://localhost:2333/aggregate/timeline 200
+@shiro/web:dev: [Request/Server]: http://localhost:2333/notes/latest
+@shiro/web:dev: locale extracted: zh from referer: http://localhost:2323/posts/default/123
+@shiro/web:dev: [Response/Server]: http://localhost:2333/notes/latest 200
+@shiro/web:dev: ○ Compiling /[locale]/posts ...
+@shiro/web:dev: [Request/Server]: http://localhost:2333/aggregate/top?size=5
+@shiro/web:dev: locale extracted: zh from referer: http://localhost:2323/posts/default/123
+@shiro/web:dev: [Response/Server]: http://localhost:2333/aggregate/top?size=5 200
+@shiro/web:dev:  GET / 200 in 1069ms (compile: 127ms, proxy.ts: 14ms, generate-params: 65ms, render: 927ms)
+@shiro/web:dev: [Request/Server]: http://localhost:2333/posts?page=1&size=10&sortOrder=1&truncate=310&lang=zh
+@shiro/web:dev: locale extracted: zh from referer: http://localhost:2323/
+@shiro/web:dev: [Response/Server]: http://localhost:2333/posts?page=1&size=10&sortOrder=1&truncate=310&lang=zh 200
+@shiro/web:dev: [Request/Server]: http://localhost:2333/posts?page=1&size=10&sortOrder=1&truncate=310&lang=zh
+@shiro/web:dev: locale extracted: zh from referer: http://localhost:2323/
+@shiro/web:dev: [Response/Server]: http://localhost:2333/posts?page=1&size=10&sortOrder=1&truncate=310&lang=zh 200
+@shiro/web:dev:  GET /posts?view_mode=loose 200 in 270ms (compile: 124ms, proxy.ts: 9ms, generate-params: 78ms, render: 138ms)
+@shiro/web:dev: [Request/Server]: http://localhost:2333/posts?page=1&size=10&sortOrder=1&truncate=310&lang=zh
+@shiro/web:dev: locale extracted: zh from referer: http://localhost:2323/posts?view_mode=loose
+@shiro/web:dev: [Response/Server]: http://localhost:2333/posts?page=1&size=10&sortOrder=1&truncate=310&lang=zh 200
+@shiro/web:dev: [Request/Server]: http://localhost:2333/posts?page=1&size=10&sortOrder=1&truncate=310&lang=zh
+@shiro/web:dev: locale extracted: zh from referer: http://localhost:2323/posts?view_mode=loose
+@shiro/web:dev: [Response/Server]: http://localhost:2333/posts?page=1&size=10&sortOrder=1&truncate=310&lang=zh 200
+@shiro/web:dev:  GET /posts?view_mode=loose 200 in 335ms (compile: 70ms, proxy.ts: 13ms, generate-params: 51µs, render: 252ms)
+@shiro/web:dev:  GET /posts?view_mode=loose 200 in 185ms (compile: 66ms, proxy.ts: 16ms, generate-params: 46µs, render: 103ms)
+@shiro/web:dev: [Request/Server]: http://localhost:2333/posts/default/123?lang=zh&prefer=lexical
+@shiro/web:dev: locale extracted: zh from referer: http://localhost:2323/posts?view_mode=loose
+@shiro/web:dev: [Response/Server]: http://localhost:2333/posts/default/123?lang=zh&prefer=lexical 200
+@shiro/web:dev:  GET /posts/default/123 200 in 333ms (compile: 118ms, proxy.ts: 7ms, render: 208ms)
+@shiro/web:dev: [Request/Server]: http://localhost:2333/notes/latest
+@shiro/web:dev: locale extracted: zh from referer: http://localhost:2323/posts/default/123
+@shiro/web:dev: [Response/Server]: http://localhost:2333/notes/latest 200
+@shiro/web:dev:  GET /notes 200 in 152ms (compile: 73ms, proxy.ts: 5ms, generate-params: 47ms, render: 74ms)
+@shiro/web:dev: [Request/Server]: http://localhost:2333/aggregate/timeline
+@shiro/web:dev: locale extracted: zh from referer: http://localhost:2323/notes
+@shiro/web:dev: [Response/Server]: http://localhost:2333/aggregate/timeline 200
+@shiro/web:dev: ○ Compiling /[locale]/[slug] ...
+@shiro/web:dev:  GET /timeline 200 in 208ms (compile: 118ms, proxy.ts: 9ms, generate-params: 76ms, render: 82ms)
+@shiro/web:dev:  GET /timeline?type=note 200 in 150ms (compile: 43ms, proxy.ts: 5ms, generate-params: 29µs, render: 102ms)
+@shiro/web:dev:  GET /timeline?type=post 200 in 129ms (compile: 83ms, proxy.ts: 6ms, generate-params: 57ms, render: 40ms)
+@shiro/web:dev:  GET /timeline?memory=1 200 in 143ms (compile: 80ms, proxy.ts: 8ms, generate-params: 49ms, render: 55ms)
+@shiro/web:dev:  GET /thinking 200 in 114ms (compile: 77ms, proxy.ts: 5ms, generate-params: 49ms, render: 32ms)
+@shiro/web:dev: [Request/Server]: http://localhost:2333/pages/slug/cordClip?prefer=lexical
+@shiro/web:dev: locale extracted: zh from referer: http://localhost:2323/notes
+@shiro/web:dev: [Response/Server]: http://localhost:2333/pages/slug/cordClip?prefer=lexical 404
+@shiro/web:dev: Error: INVALID_MESSAGE: Message at `common.loading_default` resolved to an array, but only strings are supported. See https://next-intl.dev/docs/usage/translations#arrays-of-messages
+@shiro/web:dev:     at Loading (src\components\ui\loading\index.tsx:18:30)
+@shiro/web:dev:   16 | }) => {
+@shiro/web:dev:   17 |   const t = useTranslations('common')
+@shiro/web:dev: > 18 |   const defaultLoadingText = t('loading_default')
+@shiro/web:dev:      |                              ^
+@shiro/web:dev:   19 |   const nextLoadingText = useDefaultLoadingText
+@shiro/web:dev:   20 |     ? defaultLoadingText
+@shiro/web:dev:   21 |     : loadingText {
+@shiro/web:dev:   code: 'INVALID_MESSAGE',
+@shiro/web:dev:   originalMessage: 'Message at `common.loading_default` resolved to an array, but only strings are supported. See https://next-intl.dev/docs/usage/translations#arrays-of-messages'
+@shiro/web:dev: }
+@shiro/web:dev:  GET /cordClip 200 in 13.8s (compile: 13.5s, proxy.ts: 8ms, render: 332ms)
+@shiro/web:dev: Error: INVALID_MESSAGE: Message at `common.loading_default` resolved to an array, but only strings are supported. See https://next-intl.dev/docs/usage/translations#arrays-of-messages
+@shiro/web:dev:     at Loading (src\components\ui\loading\index.tsx:18:30)
+@shiro/web:dev:   16 | }) => {
+@shiro/web:dev:   17 |   const t = useTranslations('common')
+@shiro/web:dev: > 18 |   const defaultLoadingText = t('loading_default')
+@shiro/web:dev:      |                              ^
+@shiro/web:dev:   19 |   const nextLoadingText = useDefaultLoadingText
+@shiro/web:dev:   20 |     ? defaultLoadingText
+@shiro/web:dev:   21 |     : loadingText {
+@shiro/web:dev:   code: 'INVALID_MESSAGE',
+@shiro/web:dev:   originalMessage: 'Message at `common.loading_default` resolved to an array, but only strings are supported. See https://next-intl.dev/docs/usage/translations#arrays-of-messages'
+@shiro/web:dev: }
+@shiro/web:dev: Error: INVALID_MESSAGE: Message at `common.loading_default` resolved to an array, but only strings are supported. See https://next-intl.dev/docs/usage/translations#arrays-of-messages
+@shiro/web:dev:     at Loading (src\components\ui\loading\index.tsx:18:30)
+@shiro/web:dev:   16 | }) => {
+@shiro/web:dev:   17 |   const t = useTranslations('common')
+@shiro/web:dev: > 18 |   const defaultLoadingText = t('loading_default')
+@shiro/web:dev:      |                              ^
+@shiro/web:dev:   19 |   const nextLoadingText = useDefaultLoadingText
+@shiro/web:dev:   20 |     ? defaultLoadingText
+@shiro/web:dev:   21 |     : loadingText {
+@shiro/web:dev:   code: 'INVALID_MESSAGE',
+@shiro/web:dev:   originalMessage: 'Message at `common.loading_default` resolved to an array, but only strings are supported. See https://next-intl.dev/docs/usage/translations#arrays-of-messages'
+@shiro/web:dev: }
+@shiro/web:dev:  GET /thinking 200 in 594ms (compile: 123ms, proxy.ts: 6ms, generate-params: 92ms, render: 465ms)
+@shiro/web:dev: [Request/Server]: http://localhost:2333/topics/all
+@shiro/web:dev: locale extracted: zh from referer: http://localhost:2323/timeline?memory=1
+@shiro/web:dev: [Response/Server]: http://localhost:2333/topics/all 200
+@shiro/web:dev: Error: INVALID_MESSAGE: Message at `common.loading_default` resolved to an array, but only strings are supported. See https://next-intl.dev/docs/usage/translations#arrays-of-messages
+@shiro/web:dev:     at Loading (src\components\ui\loading\index.tsx:18:30)
+@shiro/web:dev:   16 | }) => {
+@shiro/web:dev:   17 |   const t = useTranslations('common')
+@shiro/web:dev: > 18 |   const defaultLoadingText = t('loading_default')
+@shiro/web:dev:      |                              ^
+@shiro/web:dev:   19 |   const nextLoadingText = useDefaultLoadingText
+@shiro/web:dev:   20 |     ? defaultLoadingText
+@shiro/web:dev:   21 |     : loadingText {
+@shiro/web:dev:   code: 'INVALID_MESSAGE',
+@shiro/web:dev:   originalMessage: 'Message at `common.loading_default` resolved to an array, but only strings are supported. See https://next-intl.dev/docs/usage/translations#arrays-of-messages'
+@shiro/web:dev: }
+@shiro/web:dev: Error: INVALID_MESSAGE: Message at `common.loading_default` resolved to an array, but only strings are supported. See https://next-intl.dev/docs/usage/translations#arrays-of-messages
+@shiro/web:dev:     at Loading (src\components\ui\loading\index.tsx:18:30)
+@shiro/web:dev:   16 | }) => {
+@shiro/web:dev:   17 |   const t = useTranslations('common')
+@shiro/web:dev: > 18 |   const defaultLoadingText = t('loading_default')
+@shiro/web:dev:      |                              ^
+@shiro/web:dev:   19 |   const nextLoadingText = useDefaultLoadingText
+@shiro/web:dev:   20 |     ? defaultLoadingText
+@shiro/web:dev:   21 |     : loadingText {
+@shiro/web:dev:   code: 'INVALID_MESSAGE',
+@shiro/web:dev:   originalMessage: 'Message at `common.loading_default` resolved to an array, but only strings are supported. See https://next-intl.dev/docs/usage/translations#arrays-of-messages'
+@shiro/web:dev: }
+@shiro/web:dev:  GET /thinking 200 in 563ms (compile: 212ms, proxy.ts: 10ms, generate-params: 170ms, render: 340ms)
+@shiro/web:dev:  GET /thinking 200 in 252ms (compile: 146ms, proxy.ts: 10ms, generate-params: 88ms, render: 95ms)
+@shiro/web:dev:  GET / 200 in 205ms (compile: 154ms, proxy.ts: 10ms, generate-params: 80ms, render: 41ms)
+@shiro/web:dev: [Request/Server]: http://localhost:2333/aggregate/top?size=5
+@shiro/web:dev: locale extracted: zh from referer: http://localhost:2323/thinking
+@shiro/web:dev: [Response/Server]: http://localhost:2333/aggregate/top?size=5 200
+@shiro/web:dev: ○ Compiling /[locale]/friends ...
+@shiro/web:dev: Error: INVALID_MESSAGE: Message at `common.loading_default` resolved to an array, but only strings are supported. See https://next-intl.dev/docs/usage/translations#arrays-of-messages
+@shiro/web:dev:     at Loading (src\components\ui\loading\index.tsx:18:30)
+@shiro/web:dev:   16 | }) => {
+@shiro/web:dev:   17 |   const t = useTranslations('common')
+@shiro/web:dev: > 18 |   const defaultLoadingText = t('loading_default')
+@shiro/web:dev:      |                              ^
+@shiro/web:dev:   19 |   const nextLoadingText = useDefaultLoadingText
+@shiro/web:dev:   20 |     ? defaultLoadingText
+@shiro/web:dev:   21 |     : loadingText {
+@shiro/web:dev:   code: 'INVALID_MESSAGE',
+@shiro/web:dev:   originalMessage: 'Message at `common.loading_default` resolved to an array, but only strings are supported. See https://next-intl.dev/docs/usage/translations#arrays-of-messages'
+@shiro/web:dev: }
+@shiro/web:dev: Error: INVALID_MESSAGE: Message at `common.loading_default` resolved to an array, but only strings are supported. See https://next-intl.dev/docs/usage/translations#arrays-of-messages
+@shiro/web:dev:     at Loading (src\components\ui\loading\index.tsx:18:30)
+@shiro/web:dev:   16 | }) => {
+@shiro/web:dev:   17 |   const t = useTranslations('common')
+@shiro/web:dev: > 18 |   const defaultLoadingText = t('loading_default')
+@shiro/web:dev:      |                              ^
+@shiro/web:dev:   19 |   const nextLoadingText = useDefaultLoadingText
+@shiro/web:dev:   20 |     ? defaultLoadingText
+@shiro/web:dev:   21 |     : loadingText {
+@shiro/web:dev:   code: 'INVALID_MESSAGE',
+@shiro/web:dev:   originalMessage: 'Message at `common.loading_default` resolved to an array, but only strings are supported. See https://next-intl.dev/docs/usage/translations#arrays-of-messages'
+@shiro/web:dev: }
+@shiro/web:dev:  GET /thinking 200 in 428ms (compile: 110ms, proxy.ts: 6ms, generate-params: 78ms, render: 312ms)
+@shiro/web:dev: [Request/Server]: http://localhost:2333/aggregate/top?size=5
+@shiro/web:dev: locale extracted: zh from referer: http://localhost:2323/thinking
+@shiro/web:dev: [Response/Server]: http://localhost:2333/aggregate/top?size=5 200
+@shiro/web:dev:  GET / 200 in 251ms (compile: 123ms, proxy.ts: 6ms, generate-params: 84ms, render: 121ms)
+@shiro/web:dev: [Request/Server]: http://localhost:2333/aggregate/top?size=5
+@shiro/web:dev: locale extracted: ja from referer: http://localhost:2323/
+@shiro/web:dev: [Response/Server]: http://localhost:2333/aggregate/top?size=5 200
+@shiro/web:dev:  GET /ja 200 in 366ms (compile: 184ms, proxy.ts: 6ms, generate-params: 147ms, render: 176ms)
+@shiro/web:dev:  GET /en 200 in 232ms (compile: 106ms, proxy.ts: 6ms, generate-params: 71ms, render: 120ms)
+@shiro/web:dev: [Request/Server]: http://localhost:2333/aggregate/top?size=5
+@shiro/web:dev: locale extracted: zh from referer: http://localhost:2323/en
+@shiro/web:dev: [Response/Server]: http://localhost:2333/aggregate/top?size=5 200
+@shiro/web:dev:  GET / 200 in 151ms (compile: 69ms, proxy.ts: 4ms, generate-params: 47ms, render: 78ms)
+@shiro/web:dev: ✓ Finished filesystem cache database compaction in 11.7s
+@shiro/web:dev: ✓ Compiled in 12.8s
+@shiro/web:dev:  GET / 200 in 743ms (compile: 575ms, proxy.ts: 5ms, generate-params: 110ms, render: 162ms)
+@shiro/web:dev: ✓ Compiled in 86s
+@shiro/web:dev: ✓ Finished writing to filesystem cache in 25.8s
+@shiro/web:dev: ✓ Finished filesystem cache database compaction in 50s
+@shiro/web:dev: ✓ Finished writing to filesystem cache in 49s
+@shiro/web:dev: ✓ Finished filesystem cache database compaction in 21.5s
+@shiro/web:dev: ✓ Finished filesystem cache database compaction in 12.0s
+@shiro/web:dev: ⚠ Fast Refresh had to perform a full reload when ./apps/web/src/atoms/viewport.ts changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+@shiro/web:dev: [Request/Server]: http://localhost:2333/aggregate/top?size=5
+@shiro/web:dev: locale extracted: zh from referer: http://localhost:2323/
+@shiro/web:dev: [Response/Server]: http://localhost:2333/aggregate/top?size=5 200
+@shiro/web:dev:  GET / 200 in 392ms (compile: 71ms, proxy.ts: 8ms, generate-params: 22µs, render: 313ms)
+@shiro/web:dev:  GET / 200 in 7.3s (compile: 6.4s, proxy.ts: 555ms, generate-params: 25µs, render: 430ms)
+@shiro/web:dev:  GET / 200 in 7.4s (compile: 3.8s, proxy.ts: 473ms, generate-params: 238ms, render: 3.2s)
+@shiro/web:dev: [Request/Server]: http://localhost:2333/posts/default/123?lang=zh&prefer=lexical
+@shiro/web:dev: locale extracted: zh from referer: http://localhost:2323/posts/default/123
+@shiro/web:dev: ⨯ Error [FetchError]: [GET] "http://localhost:2333/aggregate?theme=shiro": <no response> fetch failed
+@shiro/web:dev:     at async fetcher (src\app\[locale]\api.tsx:19:19)
+@shiro/web:dev:   17 |   const queryClient = getQueryClient()
+@shiro/web:dev:   18 |   const fetcher = async () => {
+@shiro/web:dev: > 19 |     const data = (await $fetch<
+@shiro/web:dev:      |                   ^
+@shiro/web:dev:   20 |       AggregateRoot & {
+@shiro/web:dev:   21 |         theme: AppThemeConfig
+@shiro/web:dev:   22 |       } {
+@shiro/web:dev:   digest: '1094813723',
+@shiro/web:dev:   [cause]: TypeError: fetch failed
+@shiro/web:dev:       at async fetcher (src\app\[locale]\api.tsx:19:19)
+@shiro/web:dev:     17 |   const queryClient = getQueryClient()
+@shiro/web:dev:     18 |   const fetcher = async () => {
+@shiro/web:dev:   > 19 |     const data = (await $fetch<
+@shiro/web:dev:        |                   ^
+@shiro/web:dev:     20 |       AggregateRoot & {
+@shiro/web:dev:     21 |         theme: AppThemeConfig
+@shiro/web:dev:     22 |       } {
+@shiro/web:dev:     [cause]: AggregateError: 
+@shiro/web:dev:         at ignore-listed frames {
+@shiro/web:dev:       code: 'ECONNREFUSED'
+@shiro/web:dev:     }
+@shiro/web:dev:   }
+@shiro/web:dev: }
+@shiro/web:dev: [Request/Server]: http://localhost:2333/posts/default/123?lang=zh&prefer=lexical
+@shiro/web:dev: locale extracted: zh from referer: http://localhost:2323/posts/default/123
+@shiro/web:dev: [dotenv@17.2.3] injecting env (0) from .env -- tip: 👥 sync secrets across teammates & machines: https://dotenvx.com/ops
+@shiro/web:dev: Error fetching repo info: 
+@shiro/web:dev: [?25h
+@shiro/web:dev:  ELIFECYCLE  Command failed with exit code 4294967295.
+
+ Tasks:    0 successful, 1 total
+Cached:    0 cached, 1 total
+  Time:    120h59m58.779s 
+Failed:    @shiro/web#dev
+
+ ELIFECYCLE  Command failed with exit code 4294967295.
